@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgMaskGrad" cx="50%" cy="42%" r="70%">
+      <stop offset="0%" stop-color="#1b2334" />
+      <stop offset="60%" stop-color="#0d111a" />
+      <stop offset="100%" stop-color="#06080d" />
+    </radialGradient>
+    <linearGradient id="cyanArcM" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="55%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="amberArcM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#facc15" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+    <linearGradient id="redArcM" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#dc2626" />
+    </linearGradient>
+    <linearGradient id="letterGradM" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+    <linearGradient id="apexSlashM" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ef4444" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed background required for maskable adaptive icon -->
+  <rect x="0" y="0" width="512" height="512" fill="url(#bgMaskGrad)" />
+
+  <!-- All foreground artwork scaled to 0.78 around (256,256) so >14% safe padding is preserved -->
+  <g transform="translate(256, 256) scale(0.76) translate(-256, -256)">
+    <circle cx="256" cy="256" r="204" fill="none" stroke="#1e293b" stroke-width="2.5" />
+    <circle cx="256" cy="256" r="154" fill="#090d16" fill-opacity="0.76" stroke="#1e293b" stroke-width="2" />
+
+    <!-- Track background arc -->
+    <path d="M 125.9 386.1 A 184 184 0 1 1 386.1 386.1"
+          fill="none" stroke="#1e293b" stroke-width="24" stroke-linecap="round" />
+
+    <!-- Segment 1: Emerald -> Cyan -->
+    <path d="M 125.9 386.1 A 184 184 0 1 1 303.6 78.3"
+          fill="none" stroke="url(#cyanArcM)" stroke-width="22" stroke-linecap="round" />
+
+    <!-- Segment 2: Amber -> Orange -->
+    <path d="M 324.9 85.4 A 184 184 0 0 1 437.2 224.1"
+          fill="none" stroke="url(#amberArcM)" stroke-width="22" stroke-linecap="round" />
+
+    <!-- Segment 3: Crimson Redline -->
+    <path d="M 439.7 246.4 A 184 184 0 0 1 386.1 386.1"
+          fill="none" stroke="url(#redArcM)" stroke-width="22" stroke-linecap="round" />
+
+    <!-- Sweeping Apex Speed Line -->
+    <path d="M 142 362 L 240 342 L 372 342 L 352 358 L 244 358 L 130 378 Z" fill="url(#apexSlashM)" />
+    <path d="M 176 382 L 338 382 L 328 392 L 166 392 Z" fill="#38bdf8" opacity="0.75" />
+
+    <!-- Geometric Racing "C" -->
+    <path d="M 244 174 L 182 174 C 154 174 134 192 128 220 L 118 268 C 112 296 128 314 156 314 L 220 314 L 227 282 L 170 282 C 158 282 153 276 156 264 L 164 224 C 167 212 175 206 187 206 L 237 206 Z"
+          fill="url(#letterGradM)" />
+
+    <!-- Geometric Racing "A" -->
+    <path d="M 294 174 L 336 174 L 368 314 L 331 314 L 325 286 L 274 286 L 258 314 L 222 314 Z M 307 214 L 287 258 L 319 258 Z"
+          fill="url(#letterGradM)" />
+
+    <!-- Redline peak pointer -->
+    <polygon points="390,150 426,118 408,166" fill="#ef4444" />
+  </g>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#1c2436" />
+      <stop offset="58%" stop-color="#0d111a" />
+      <stop offset="100%" stop-color="#06080d" />
+    </radialGradient>
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#64748b" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0.6" />
+    </linearGradient>
+    <linearGradient id="cyanArc" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="55%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="amberArc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#facc15" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+    <linearGradient id="redArc" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#dc2626" />
+    </linearGradient>
+    <linearGradient id="letterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+    <linearGradient id="apexSlash" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ef4444" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded dark carbon chassis -->
+  <rect x="8" y="8" width="496" height="496" rx="110" fill="url(#bgGrad)" stroke="url(#rimGrad)" stroke-width="6" />
+
+  <!-- Subtle inner telemetry dial ring -->
+  <circle cx="256" cy="256" r="204" fill="none" stroke="#1e293b" stroke-width="2" />
+  <circle cx="256" cy="256" r="154" fill="#090d16" fill-opacity="0.72" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Track background arc (135 deg to 45 deg clockwise) -->
+  <path d="M 125.9 386.1 A 184 184 0 1 1 386.1 386.1"
+        fill="none" stroke="#1e293b" stroke-width="22" stroke-linecap="round" />
+
+  <!-- Segment 1: Low-to-Mid RPM Telemetry (Emerald -> Cyan) -->
+  <path d="M 125.9 386.1 A 184 184 0 1 1 303.6 78.3"
+        fill="none" stroke="url(#cyanArc)" stroke-width="20" stroke-linecap="round" />
+
+  <!-- Segment 2: Peak Torque Zone (Amber -> Orange) -->
+  <path d="M 324.9 85.4 A 184 184 0 0 1 437.2 224.1"
+        fill="none" stroke="url(#amberArc)" stroke-width="20" stroke-linecap="round" />
+
+  <!-- Segment 3: Redline Boost Zone (Crimson) -->
+  <path d="M 439.7 246.4 A 184 184 0 0 1 386.1 386.1"
+        fill="none" stroke="url(#redArc)" stroke-width="20" stroke-linecap="round" />
+
+  <!-- RPM Dial Tick Marks -->
+  <g stroke="#94a3b8" stroke-width="4" stroke-linecap="round" opacity="0.75">
+    <line x1="112" y1="400" x2="124" y2="388" />
+    <line x1="78" y1="330" x2="94" y2="323" />
+    <line x1="64" y1="256" x2="82" y2="256" />
+    <line x1="78" y1="182" x2="94" y2="189" />
+    <line x1="120" y1="120" x2="132" y2="132" />
+    <line x1="182" y1="78" x2="189" y2="94" />
+    <line x1="256" y1="64" x2="256" y2="82" />
+    <line x1="330" y1="78" x2="323" y2="94" />
+    <line x1="392" y1="120" x2="380" y2="132" stroke="#f97316" />
+    <line x1="434" y1="182" x2="418" y2="189" stroke="#f97316" />
+    <line x1="448" y1="256" x2="430" y2="256" stroke="#ef4444" />
+    <line x1="434" y1="330" x2="418" y2="323" stroke="#ef4444" />
+    <line x1="400" y1="400" x2="388" y2="388" stroke="#ef4444" />
+  </g>
+
+  <!-- Sweeping Apex Speed Line at bottom -->
+  <path d="M 142 362 L 240 342 L 372 342 L 352 358 L 244 358 L 130 378 Z" fill="url(#apexSlash)" />
+  <path d="M 176 382 L 338 382 L 328 392 L 166 392 Z" fill="#38bdf8" opacity="0.7" />
+
+  <!-- Geometric Racing "C" Monogram (forward slanted) -->
+  <path d="M 244 174 L 182 174 C 154 174 134 192 128 220 L 118 268 C 112 296 128 314 156 314 L 220 314 L 227 282 L 170 282 C 158 282 153 276 156 264 L 164 224 C 167 212 175 206 187 206 L 237 206 Z"
+        fill="url(#letterGrad)" />
+
+  <!-- Geometric Racing "A" Monogram (forward slanted, sharp apex peak) -->
+  <path d="M 294 174 L 336 174 L 368 314 L 331 314 L 325 286 L 274 286 L 258 314 L 222 314 Z M 307 214 L 287 258 L 319 258 Z"
+        fill="url(#letterGrad)" />
+
+  <!-- Red apex accent chevron between C & A / top needle indicator -->
+  <polygon points="390,150 426,118 408,166" fill="#ef4444" />
+</svg>
